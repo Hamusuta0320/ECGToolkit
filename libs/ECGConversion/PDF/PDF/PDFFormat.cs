@@ -1323,7 +1323,7 @@ namespace ECGConversion.PDF
 				sb.Append(birthDate.Year.ToString("0000"));
 			}
 
-			sb.Append("\nAge:  ");
+			sb.Append("\n年龄:  ");
 
 			ushort ageVal;
 			ECGConversion.ECGDemographics.AgeDefinition ad;
@@ -1341,7 +1341,7 @@ namespace ECGConversion.PDF
 			else
 				sb.Append("0");
 
-			sb.Append("\nGen:  ");
+			sb.Append("\n性别:  ");
 			if (_Demographics.Gender != ECGConversion.ECGDemographics.Sex.Null)
 				sb.Append(_Demographics.Gender.ToString());
 			sb.Append("\nDep:  ");
