@@ -699,7 +699,7 @@ namespace ECGConversion.PDF
 
 						    cb.Transform(new System.Drawing.Drawing2D.Matrix(1, 0, 0, 1, 0, writer.PageSize.Height));
 
-						    cb.SetFontAndSize(BaseFont.CreateFont(BaseFont.COURIER, BaseFont.CP1252, false), 8.0f);
+						    cb.SetFontAndSize(BaseFont.CreateFont("C:/Windows/Fonts/simsun.ttc,0", BaseFont.IDENTITY_H, BaseFont.EMBEDDED), 8.0f);
 
 						    if (bRotated)
 						    {
@@ -726,8 +726,8 @@ namespace ECGConversion.PDF
 							    cb.SetLineWidth(0.5f);
 							    cb.SetRGBColorStroke(0, 0, 0);
 
-							    cb.SetFontAndSize(BaseFont.CreateFont(BaseFont.COURIER, BaseFont.CP1252, false), 8.0f);
-							    PDFTool.DrawGridHeader(cb, gridRect, 25.0f, _Gain, _FilterBottomCutoff, _FilterTopCutoff);
+                                cb.SetFontAndSize(BaseFont.CreateFont("C:/Windows/Fonts/simsun.ttc,0", BaseFont.IDENTITY_H, BaseFont.EMBEDDED), 8.0f);
+                                PDFTool.DrawGridHeader(cb, gridRect, 25.0f, _Gain, _FilterBottomCutoff, _FilterTopCutoff);
 
 							    switch (_DrawType)
 							    {
@@ -1027,8 +1027,8 @@ namespace ECGConversion.PDF
 							    cb.SetLineWidth(0.5f);
 							    cb.SetRGBColorStroke(0, 0, 0);
 
-							    cb.SetFontAndSize(BaseFont.CreateFont(BaseFont.COURIER, BaseFont.CP1252, false), 8.0f);
-							    PDFTool.DrawGridHeader(cb, gridRect, 25.0f, _Gain, _FilterBottomCutoff, _FilterTopCutoff);
+                                cb.SetFontAndSize(BaseFont.CreateFont("C:/Windows/Fonts/simsun.ttc,0", BaseFont.IDENTITY_H, BaseFont.EMBEDDED), 8.0f);
+                                PDFTool.DrawGridHeader(cb, gridRect, 25.0f, _Gain, _FilterBottomCutoff, _FilterTopCutoff);
 
                                 float fJump = sigs.IsFifteenLeads ? 16f : 20f;
 
@@ -1092,7 +1092,7 @@ namespace ECGConversion.PDF
 
 										    cb.Transform(new System.Drawing.Drawing2D.Matrix(1, 0, 0, 1, 0, writer.PageSize.Height));
 
-										    cb.SetFontAndSize(BaseFont.CreateFont(BaseFont.COURIER, BaseFont.CP1252, false), 8.0f);
+										    cb.SetFontAndSize(BaseFont.CreateFont("C:/Windows/Fonts/simsun.ttc,0", BaseFont.IDENTITY_H, BaseFont.EMBEDDED), 8.0f);
 									    }
 									
 									    cb.SetLineWidth(0.5f);
@@ -1119,7 +1119,7 @@ namespace ECGConversion.PDF
 								    cb.SetLineWidth(0.5f);
 								    cb.SetRGBColorStroke(0, 0, 0);
 
-								    cb.SetFontAndSize(BaseFont.CreateFont(BaseFont.COURIER, BaseFont.CP1252, false), 8.0f);
+								    cb.SetFontAndSize(BaseFont.CreateFont("C:/Windows/Fonts/simsun.ttc,0", BaseFont.IDENTITY_H, BaseFont.EMBEDDED), 8.0f);
 								    PDFTool.DrawGridHeader(cb, gridRect, dtStart.AddMilliseconds((start * 1000.0) / sigs.RhythmSamplesPerSecond), _DrawSpeed, _Gain, _FilterBottomCutoff, _FilterTopCutoff);
 
 								    int temp = 0;
@@ -1251,7 +1251,7 @@ namespace ECGConversion.PDF
 				catch {}
 			}
 
-			cb.SetFontAndSize(BaseFont.CreateFont(BaseFont.COURIER, BaseFont.CP1252, false), 8.0f);
+			cb.SetFontAndSize(BaseFont.CreateFont("C:/Windows/Fonts/simsun.ttc,0", BaseFont.IDENTITY_H, BaseFont.EMBEDDED), 8.0f);
 
 			StringBuilder sb = new StringBuilder();
 
@@ -1259,7 +1259,7 @@ namespace ECGConversion.PDF
 			float fTempY = point.Y;
 
 			sb.Append("Name:       ").Append(_Demographics.LastName);
-			sb.Append("\nPatient ID: ").Append(_Demographics.PatientID);
+			sb.Append("\n患者 ID: ").Append(_Demographics.PatientID);
 
 			GlobalMeasurements gms = _GlobalMeasurements;
 
@@ -1402,7 +1402,7 @@ namespace ECGConversion.PDF
 			{
 				foreach (FreeTextSpec ft in fts)
 				{
-					cb.SetFontAndSize(BaseFont.CreateFont(BaseFont.COURIER, BaseFont.CP1252, false), ft.FontSize);
+					cb.SetFontAndSize(BaseFont.CreateFont("C:/Windows/Fonts/simsun.ttc,0", BaseFont.IDENTITY_H, BaseFont.EMBEDDED), ft.FontSize);
 
 					DrawText(cb, ft.Point, new StringBuilder(ft.Text), (fLineHeight * ft.FontSize) / 8.0f, headerRect.Width);
 				}
